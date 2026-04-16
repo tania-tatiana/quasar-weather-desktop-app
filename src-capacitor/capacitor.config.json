@@ -1,0 +1,11 @@
+{
+  "appId": "com.atmosphere.weather.app",
+  "appName": "Quasar App",
+  "webDir": "www",
+  "plugins": {
+    "Keyboard": {
+      "resize": "body",
+      "resizeOnFullScreen": true
+    }
+  }
+}
